@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botframe Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="sidebar">
+            <h2 class="logo">Botframe</h2>
+            <div id="input-container" class="scroll-area">
+                </div>
+            <div class="action-buttons">
+                <button class="btn btn-bot" onclick="addInputRow('bot')">+ Bot nói</button>
+                <button class="btn btn-user" onclick="addInputRow('user')">+ Người dùng nói</button>
+            </div>
+        </div>
+
+        <div class="preview-area">
+            <div class="iphone-container">
+                <div class="iphone-frame">
+                    <div class="iphone-screen">
+                        <div class="status-bar">
+                            <div class="time">9:41</div>
+                            <div class="icons">📶 🔋</div>
+                        </div>
+                        <div class="chat-header">
+                            <span class="back-btn">❮</span>
+                            <div class="contact-info">
+                                <div class="avatar"></div>
+                                <span>BotFrame</span>
+                            </div>
+                        </div>
+                        <div class="chat-window" id="chat-display"></div>
+                        <div class="chat-footer">
+                            <div class="input-mockup">Tin nhắn...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
